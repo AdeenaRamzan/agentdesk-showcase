@@ -1,5 +1,4 @@
-<h1 align="center">AgentDesk</h1>
-<p align="center"><b>A WhatsApp front desk and CRM for salons and clinics.</b><br>Answers customers in English and Arabic, books appointments, reminds them, and gives the owner one place for every chat, booking and customer.</p>
+<p align="center"><img src="assets/banner.jpg" alt="AgentDesk: your front desk, always open. A WhatsApp assistant and CRM for salons and clinics." width="100%"></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/tests-66_passing-6a275c?style=for-the-badge&labelColor=250c20" alt="66 tests passing">
@@ -22,7 +21,30 @@
 
 Salons and clinics in the UAE and UK take most bookings on WhatsApp. Messages that arrive late at night or in a busy afternoon get slow replies, customers book somewhere else, and no-shows waste chair time. Most owners also have no clean list of their customers, so sending the right offer to the right people is hard.
 
-## See it
+## Watch it book
+
+<p align="center"><img src="assets/demo.gif" alt="A customer asks for a price, picks a time and gets a confirmed booking, first in English and then in Arabic" width="100%"></p>
+
+## What it does
+
+<p align="center"><img src="assets/tiles.png" alt="Answers day and night, books without clashes, follows up, hands over to a person, sends offers only with consent, and copies your data to Google Sheets" width="100%"></p>
+
+<details>
+<summary><b>Full feature list</b></summary>
+
+| On WhatsApp | For the owner |
+|---|---|
+| Prices, hours, location and FAQ answers from the owner's own facts | **Chats** with *Take over / Hand back to AI* |
+| Books, cancels and moves appointments, never double-booking | **Contacts** with tags, visits, notes and offer consent |
+| Replies in **English or Arabic** | **Send** from the business number (approved template after 24 hours) |
+| Reminder **24 hours before** | **Broadcast** to a tag, only to people who agreed, never to STOP |
+| **Google review request** after the visit | **Google Sheets copy** by pasting one line, CSV downloads, Monday email report |
+| "Can I talk to a person?" goes to the owner | **Own brand:** name, logo and colour |
+| STOP / START / "delete my data" | Calendar, leads board, team logins, settings with no code |
+
+</details>
+
+## Inside the dashboard
 
 <p align="center"><img src="assets/chats.jpg" alt="Chats: the assistant answers and books on WhatsApp; the owner can take over any chat" width="100%"></p>
 
@@ -40,18 +62,6 @@ Salons and clinics in the UAE and UK take most bookings on WhatsApp. Messages th
     <td width="50%"><img src="assets/reports.jpg" alt="Google Sheets copy by pasting one line, CSV downloads and a Monday email report" width="100%"></td>
   </tr>
 </table>
-
-## What it does
-
-| On WhatsApp | For the owner |
-|---|---|
-| Prices, hours, location and FAQ answers from the owner's own facts | **Chats** with *Take over / Hand back to AI* |
-| Books, cancels and moves appointments, never double-booking | **Contacts** with tags, visits, notes and offer consent |
-| Replies in **English or Arabic** | **Send** from the business number (approved template after 24 hours) |
-| Reminder **24 hours before** | **Broadcast** to a tag, only to people who agreed, never to STOP |
-| **Google review request** after the visit | **Google Sheets copy** by pasting one line, CSV downloads, Monday email report |
-| "Can I talk to a person?" goes to the owner | **Own brand:** name, logo and colour |
-| STOP / START / "delete my data" | Calendar, leads board, team logins, settings with no code |
 
 ## How it works
 
