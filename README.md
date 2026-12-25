@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.jpg" alt="AgentDesk: your front desk, always open. A WhatsApp assistant and CRM for salons and clinics." width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/tests-66_passing-6a275c?style=for-the-badge&labelColor=250c20" alt="66 tests passing">
+  <img src="https://img.shields.io/badge/tests-84_passing-6a275c?style=for-the-badge&labelColor=250c20" alt="84 tests passing">
   <img src="https://img.shields.io/badge/languages-English_%2B_Arabic-f3a9c8?style=for-the-badge&labelColor=250c20" alt="English and Arabic">
   <img src="https://img.shields.io/badge/live-WhatsApp_Business_number-6a275c?style=for-the-badge&labelColor=250c20" alt="Tested on a live WhatsApp number">
 </p>
@@ -27,7 +27,7 @@ Salons and clinics in the UAE and UK take most bookings on WhatsApp. Messages th
 
 ## What it does
 
-<p align="center"><img src="assets/tiles.png" alt="Answers day and night, books without clashes, follows up, hands over to a person, sends offers only with consent, and copies your data to Google Sheets" width="100%"></p>
+<p align="center"><img src="assets/tiles.png" alt="Answers day and night, checks then books, follows up, hands over to a person, sends offers only with consent, and copies your data to Google Sheets" width="100%"></p>
 
 <details>
 <summary><b>Full feature list</b></summary>
@@ -35,7 +35,7 @@ Salons and clinics in the UAE and UK take most bookings on WhatsApp. Messages th
 | On WhatsApp | For the owner |
 |---|---|
 | Prices, hours, location and FAQ answers from the owner's own facts | **Chats** with *Take over / Hand back to AI* |
-| Books, cancels and moves appointments, never double-booking | **Contacts** with tags, visits, notes and offer consent |
+| Books, cancels and moves appointments; Python checks opening hours and free slots before every booking | **Contacts** with tags, visits, notes and offer consent |
 | Replies in **English or Arabic** | **Send** from the business number (approved template after 24 hours) |
 | Reminder **24 hours before** | **Broadcast** to a tag, only to people who agreed, never to STOP |
 | **Google review request** after the visit | **Google Sheets copy** by pasting one line, CSV downloads, Monday email report |
@@ -83,7 +83,7 @@ flowchart LR
 
 ## Status (honest)
 
-- **66 automated tests pass**, including data separation between businesses, STOP rules for broadcasts and first messages, and the 24-hour rule.
+- **84 automated tests pass**, including data separation between businesses, STOP rules for broadcasts and first messages, and the 24-hour rule.
 - **Tested live** in December 2026 on a real WhatsApp Business number with a Groq key: the assistant received and answered customer messages.
 - **Not tested live yet:** a broadcast or first message with a Meta-approved template, the Google Sheets copy in a real sheet, and the Monday email.
 - No client results yet. Real numbers will be added here when they exist.
