@@ -15,7 +15,10 @@
   <img src="https://img.shields.io/badge/Groq-250c20?style=flat-square" alt="Groq">
 </p>
 
-<p align="center"><sub>Independent product build by Adeena Ramzan, not client work. The source code is private; happy to walk through it on a call.<br>All screenshots use a made-up Dubai salon with sample data.</sub></p>
+<p align="center"><b><a href="https://agentdesk.synastralabs.com/login">Try the live demo</a></b><br>
+Pick the sample salon or the sample clinic, then open <b>Try it</b> and chat like a customer. The demos are shared and run on sample data, so please don't type real personal details.</p>
+
+<p align="center"><sub>Independent product build by Adeena Ramzan, not client work. The source code is private; happy to walk through it on a call.<br>All screenshots use a made-up salon and a made-up clinic with sample data.</sub></p>
 
 ## The problem
 
