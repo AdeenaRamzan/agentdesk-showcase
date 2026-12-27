@@ -63,6 +63,17 @@ Salons and clinics in the UAE and UK take most bookings on WhatsApp. Messages th
   </tr>
 </table>
 
+## Also for clinics
+
+The same app, set up for a sample dental and skin clinic with its own services, prices and FAQs. The assistant is told to pass medical questions to the team. The clinic and its patients are made up for the demo.
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/clinic/chats.png" alt="Clinic chat: the assistant answers about insurance and the price of a teeth cleaning; the owner can take over" width="100%"></td>
+    <td width="50%"><img src="assets/clinic/settings-services.png" alt="Clinic services and prices in English and Arabic, changed in Settings with no code" width="100%"></td>
+  </tr>
+</table>
+
 ## How it works
 
 ```mermaid
